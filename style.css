@@ -1,0 +1,159 @@
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  color: #333;
+}
+
+.tracker-container {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  width: 420px;
+  max-width: 90%;
+}
+
+h2 {
+  margin: 0 0 25px 0;
+  text-align: center;
+  color: #11998e;
+  font-size: 1.8rem;
+}
+
+h3 {
+  border-bottom: 2px solid #f0f0f0;
+  padding-bottom: 8px;
+  margin: 30px 0 15px;
+  color: #444;
+  font-size: 1.1rem;
+}
+
+.stats-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.stat-box {
+  background: #f8f9fa;
+  border-left: 4px solid #11998e;
+  padding: 15px;
+  flex: 1;
+  text-align: center;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.stat-box h4 {
+  margin: 0;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  color: #777;
+  letter-spacing: 0.5px;
+}
+
+.stat-box h1 {
+  margin: 8px 0 0 0;
+  font-size: 1.5rem;
+  color: #222;
+}
+
+.workout-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.workout-list li {
+  background-color: #fdfdfd;
+  border: 1px solid #eaeaea;
+  color: #333;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+}
+
+.workout-duration {
+  font-weight: bold;
+  color: #11998e;
+  background: #e8f5e9;
+  padding: 4px 8px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+.delete-btn {
+  cursor: pointer;
+  background-color: #ff4d4d;
+  border: none;
+  color: #fff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-left: 10px;
+  transition: background 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: #cc0000;
+}
+
+.form-control {
+  margin-bottom: 15px;
+}
+
+.form-control label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.form-control input {
+  border: 1px solid #cccccc;
+  border-radius: 6px;
+  display: block;
+  font-size: 15px;
+  padding: 10px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.form-control input:focus {
+  outline: none;
+  border-color: #11998e;
+}
+
+.btn {
+  cursor: pointer;
+  background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+  color: #fff;
+  border: none;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 12px;
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(56, 239, 125, 0.3);
+  transition: transform 0.1s, opacity 0.2s;
+}
+
+.btn:hover {
+  opacity: 0.95;
+}
+
+.btn:active {
+  transform: scale(0.98);
+}

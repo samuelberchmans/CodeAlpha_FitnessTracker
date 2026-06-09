@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fitness Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="tracker-container">
+    <h2>💪 Fitness Tracker</h2>
+    
+    <div class="stats-container">
+      <div class="stat-box">
+        <h4>Total Workouts</h4>
+        <h1 id="total-workouts">0</h1>
+      </div>
+      <div class="stat-box">
+        <h4>Active Minutes</h4>
+        <h1 id="total-minutes">0 mins</h1>
+      </div>
+    </div>
+
+    <h3>🏋️‍♂️ Workout Log History</h3>
+    <ul id="workout-list" class="workout-list">
+      </ul>
+
+    <h3>Log New Workout</h3>
+    <form id="fitness-form">
+      <div class="form-control">
+        <label for="exercise">Exercise / Activity</label>
+        <input type="text" id="exercise" placeholder="e.g., Pushups, Running, Yoga..." required />
+      </div>
+      <div class="form-control">
+        <label for="duration">Duration (Minutes)</label>
+        <input type="number" id="duration" placeholder="e.g., 30, 45..." min="1" required />
+      </div>
+      <button class="btn">Log Activity 🔥</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
